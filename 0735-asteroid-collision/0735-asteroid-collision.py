@@ -4,9 +4,9 @@ class Solution:
 
         for asteroid in asteroids:
             while stack and asteroid<0 and stack[-1]>0:
-                if stack[-1]>abs(asteroid):
+                if stack[-1]>-asteroid:
                     break
-                elif stack[-1]==abs(asteroid):
+                elif stack[-1]==-asteroid:
                     stack.pop()
                     break
                 else:
