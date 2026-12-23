@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0682-baseball-game) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0402-remove-k-digits](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1021-remove-outermost-parentheses](https://github.com/shettythrisha08/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shettythrisha08/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0853-car-fleet](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0853-car-fleet) |
@@ -201,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/shettythrisha08/leetcode-solutions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
