@@ -9,7 +9,7 @@ class Solution:
         if root is None:
             return 0
 
-        depth=1+max(self.maxDepth(root.left),self.maxDepth(root.right))
+        
 
-        return depth
+        return 1+max(self.maxDepth(root.left),self.maxDepth(root.right))
         
