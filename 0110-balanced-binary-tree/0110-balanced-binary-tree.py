@@ -5,16 +5,27 @@
 #         self.left = left
 #         self.right = right
 class Solution:
+    def Height(self,root: TreeNode | None) -> int:
+        if not root:
+            return 0
+
+        left=self.Height(root.left)
+        if left == -1:
+            return -1
+
+        right=self.Height(root.right)
+        if right == -1:
+            return -1
+
+        if abs(left-right)> 1:
+            return -1
+
+        return 1+max(left,right)
     def isBalanced(self, root: TreeNode | None) -> bool:
-        def Height(node):
-            if node is None:
-                return [True,0]
+        if root is None:
+            return True
 
-            left=Height(node.left)
-            right=Height(node.right)
+        if self.Height(root)==-1:
+            return False
 
-            balanced= (left[0] and right[0] and abs(left[1] - right[1]) <= 1 )
-
-            return [balanced, 1+max(left[1],right[1])]
-
-        return Height(root)[0]      
+        return True
